@@ -9,9 +9,8 @@ fn main() {
     let mut in_file = String::new();
     println!("Enter filename for input: ");
     stdin.read_line(&mut in_file);
-    let input = std::fs::read_to_string(in_file);
-    match day.as_str() {
-        "1" => { dayone::dayone(input.unwrap()); },
+    match day.trim() {
+        "1" => { dayone::dayone(in_file); },
         _ => { println!("No day found"); },
     }
 }
